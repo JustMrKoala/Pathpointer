@@ -1,0 +1,7 @@
+---
+pid: 13608
+cwd: "C:\Users\OLVLA\Desktop\Workspace\Pathpointer"
+command: "python \"C:\\Users\\OLVLA\\Desktop\\Workspace\\Pathpointer\\pathpointer.py\""
+started_at: 2026-06-13T00:29:33.282Z
+running_for_ms: 315002   
+---
